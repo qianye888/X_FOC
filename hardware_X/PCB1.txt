@@ -10,5 +10,3 @@ Routing Information
     Connections routed, 322
     Connections remaining, 0
 count : 4
-
-//tees//
